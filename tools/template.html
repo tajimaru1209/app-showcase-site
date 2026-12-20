@@ -25,12 +25,12 @@ h1,h2,h3,.txt b{word-break:auto-phrase;text-wrap:balance}
 .top div{display:flex;background:#fff;border-radius:99px;box-shadow:0 0 0 1px #ddd}
 button{font:inherit;font-size:14px;font-weight:600;border:0;background:none;color:var(--mute);min-height:44px;padding:0 16px;border-radius:99px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:#fff}
-.hero{position:relative;overflow:hidden;min-height:min(680px,88svh);display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);align-items:center;padding-left:var(--g)}
-.hero h1{font-size:clamp(34px,4.6vw,66px);line-height:1.2;font-weight:900;letter-spacing:-.02em}
+.hero{position:relative;overflow:hidden;min-height:clamp(240px,34svh,330px);display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);align-items:center;padding-left:var(--g)}
+.hero>div:first-child{padding:66px 0 20px}.hero h1{font-size:clamp(30px,3.5vw,50px);line-height:1.2;font-weight:900;letter-spacing:-.02em}
 .hero h1 span span{display:block}
-.hero p{margin-top:24px;font-size:18px;color:var(--mute)}
-.sns{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px}.sns a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.sns a{text-decoration:underline;text-underline-offset:5px}
-.wall{display:grid;grid-template-columns:repeat(7,96px);gap:20px;transform:rotate(-12deg) translate(0,0);justify-content:start;align-self:center;margin-block:-160px}
+.hero p{margin-top:8px;font-size:16px;color:var(--mute)}
+.sns{display:flex;flex-wrap:wrap;gap:0 20px;position:absolute;top:18px;left:calc(var(--g) + 136px);font-size:15px}.sns a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.sns a{text-decoration:underline;text-underline-offset:5px}
+.wall{display:grid;grid-template-columns:repeat(7,96px);gap:20px;transform:rotate(-12deg) translate(0,0);justify-content:start;align-self:center;margin-block:-400px}
 .wall img{border-radius:22px;box-shadow:0 8px 20px #0002}
 .wall img:nth-child(7n+2),.wall img:nth-child(7n+4),.wall img:nth-child(7n+6){translate:0 58px}
 .bar{position:sticky;top:0;z-index:5;background:#fff;border-block:1px solid #e6e6e6;padding:10px var(--g) 0}
@@ -51,6 +51,7 @@ h2{font-size:clamp(34px,5vw,60px);line-height:1.1;font-weight:900;letter-spacing
 .phone{height:clamp(300px,34vw,480px);overflow:hidden;width:min(100%,300px);margin-inline:auto;border-radius:34px 34px 0 0;box-shadow:0 0 0 7px #0006,0 20px 50px #0005;transition:translate .25s}
 .phone img{width:100%;height:auto}
 .feat a:hover .phone{translate:0 -8px}
+.first .stage{padding-top:clamp(24px,3vw,40px)}.first h2{font-size:clamp(28px,3.4vw,44px)}.first .feat{margin-top:24px}.first .txt{margin-bottom:18px}
 .subs{padding:12px var(--g) clamp(56px,7vw,104px)}
 details{border-bottom:1px solid #ddd}
 summary{display:flex;align-items:center;gap:20px;min-height:84px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
@@ -68,10 +69,11 @@ summary::after{content:"";flex:none;width:10px;height:10px;border:solid var(--in
 footer{background:#111;color:#fff;padding:56px var(--g);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}footer p{display:flex;flex-wrap:wrap;gap:8px 28px}footer a{text-decoration:underline;text-underline-offset:4px}
 @media(max-width:900px){.rows{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
-.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:104px 0 0;gap:36px}.hero h1,.hero p,.hero .sns{margin-inline:var(--g)}.hero p{margin-top:16px}
-.wall{justify-content:center;grid-template-columns:repeat(7,72px);gap:14px;margin:0;height:300px;transform:rotate(-8deg) scale(1.08)}.wall img{width:72px;height:72px;border-radius:17px}.wall img:nth-child(n+36){display:none}
+.hero{grid-template-columns:minmax(0,1fr);min-height:0;padding:76px 0 0;gap:4px}.sns{position:static;font-size:16px}.hero>div:first-child{padding:0}.hero h1,.hero p,.hero .sns{margin-inline:var(--g)}.hero p{margin-top:8px}
+.wall{justify-content:center;grid-template-columns:repeat(7,72px);gap:14px;margin:0;height:110px;transform:rotate(-8deg) scale(1.08)}.wall img{width:72px;height:72px;border-radius:17px}.wall img:nth-child(n+36){display:none}
 .tools{gap:8px}.seg button{padding:0 11px;font-size:13px}
 .feat{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:24px;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}.feat li{flex:0 0 76%;scroll-snap-align:start}.phone{height:340px;width:88%}
+.first .stage header p{display:none}.first .feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 0;padding:0;overflow:visible}.first .txt{display:block;margin-bottom:14px}.first .txt i{display:none}.first .txt b{display:block;font-size:14px;margin-top:8px}.first .phone{width:100%;height:210px;border-radius:16px 16px 0 0;box-shadow:0 0 0 3px #0006}
 .rows{grid-template-columns:minmax(0,1fr)}summary{gap:12px}h3{font-size:17px}summary em img{width:32px;height:32px;border-radius:8px}summary em{max-width:88px;overflow:hidden;padding:2px 0 2px 10px}summary small{min-width:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.phone{transition:none}}
 </style>
@@ -80,8 +82,9 @@ footer{background:#111;color:#fff;padding:56px var(--g);display:flex;flex-wrap:w
 <div class="top"><span>Hiroaki Tajima</span><div class="lang"><button id="b-ja" type="button">日本語</button><button id="b-en" type="button">English</button></div></div>
 <div class="hero"><div><h1><span lang="ja"><span>世界中の</span><span>ちょっと困った、</span><span>を解決する。</span></span><span lang="en"><span>Solving the world’s</span><span>small problems.</span></span></h1><p><span lang="ja">iPhoneアプリ{{N}}本を、目的別に。</span><span lang="en">{{N}} iPhone apps, sorted by purpose.</span></p><div class="sns">{{LINKS}}</div></div><div class="wall" aria-hidden="true">{{WALL}}</div></div>
 <div class="bar"><div class="tools"><div class="seg" role="group"><button id="m-all" type="button"><span lang="ja">すべて</span><span lang="en">All</span></button><button id="m-jp" type="button"><span lang="ja">日本向け</span><span lang="en">Japan</span></button><button id="m-en" type="button"><span lang="ja">海外向け</span><span lang="en">Global</span></button></div><input id="q" type="search" autocomplete="off" enterkeyhint="search"></div><nav aria-label="Categories">{{NAV}}</nav></div>
+<main><div class="first">{{FIRST}}</div>
 <div class="more"><h2><span lang="ja">人気</span><span lang="en">Popular</span></h2><ul class="rows">{{HOT}}</ul><h2><span lang="ja">新着</span><span lang="en">New</span></h2><ul class="rows">{{NEW}}</ul></div>
-<main>{{SECS}}<p id="none" hidden><span lang="ja">見つかりませんでした。別の言葉で試してください。</span><span lang="en">No apps found. Try another word.</span></p></main>
+{{SECS}}<p id="none" hidden><span lang="ja">見つかりませんでした。別の言葉で試してください。</span><span lang="en">No apps found. Try another word.</span></p></main>
 <footer><span>Hiroaki Tajima</span><p>{{LINKS}}</p></footer>
 <script>{
 const R=document.documentElement,$=s=>[...document.querySelectorAll(s)],q=document.getElementById('q');

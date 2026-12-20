@@ -1,3 +1,37 @@
+# work|仕事の道具|Work tools|#1a1a1a|現場を歩く人、店に立つ人、書類を作る人のための専用ツール。|Single-purpose tools for people on site, on the road and behind the counter.
+## 配る・点検する・数える|Routes, inspections and counts
+6820955409|どの道を配り終えたか、地図でひと目|See which streets your flyers have covered
+6835071974|立て看板の設置場所を記録して、全部回収|Track every yard sign and get them all back
+6846050258|ネズミ用ベイトステーションの点検地図|Map and log rodent bait stations
+6846590036|水道バルブの定期操作の記録|A valve exercising log for small water systems
+6844601319|交差点の交通量を数えるカウンター|Count traffic at an intersection
+6846442441|歩いて調べる駐車場の占有率|Parking occupancy studies on foot
+6848701108|除雪と融雪剤散布の作業記録|Log snow and ice work before a claim arrives
+6836324769|留守宅の見回り記録とレポート|Visit logs and reports for home watch
+6837613328|釣りガイドが客に渡す釣行記録|Trip logs for fishing guides and their clients
+## 工事・運転|Construction and driving
+6843240836|黒板入りの工事写真から台帳PDFまで|Site photos with a chalkboard, plus a PDF record
+6848076271|壁に隠れる前の仕事を写真で残す|Keep your electrical work before the drywall goes up
+6843573565|朝礼の内容と参加者のサインを残す|Run toolbox talks and keep the sign-in record
+6848046473|作業前に「昨日と違うこと」を確認|A pre-start check for what changed today
+6835446038|駐車場の線引きを設計して見積もる|Lay out and bid a parking lot from your truck
+6846336517|屋外作業ができる時間帯が分かる天気|Know when the weather lets you work outside
+6843628879|豪州トラック運転手の労働・休憩時間|Work and rest hours for Australian truck drivers
+6846337862|オランダの個人事業主向け、年間の労働時間の記録|Track the yearly hours test for Dutch freelancers, in Dutch
+6837954619|郵便局員のローテーション休日と給料日|Rotating days off and paydays for letter carriers
+## 店・教室・園|Shops, classrooms and nurseries
+6845561244|お店のショート動画を段取りどおりに撮影|Shoot short videos for your shop, step by step
+6843342321|理不尽な要求への対応を練習|Practise handling abusive customers, in Japanese
+6846396345|美容師の歩合と支払明細を照合|Check a hairdresser's commission statement
+6843588531|保育園のおたより作り|Write nursery school newsletters in Japanese
+6843602254|学習塾の講習案内と申込書づくり|Course flyers and sign-up forms for cram schools
+6847120301|代理の先生に渡す授業の引き継ぎ書|Sub plans for the morning you wake up sick
+## デスクワーク|Desk work
+6816673054|音を出さずに集中できるポモドーロ|A silent Pomodoro timer for shared spaces
+6791830433|シンプルで速いスキャナー|A simple, quick document scanner
+6843663961|上座・下座がすぐ分かる|Where to sit under Japanese business etiquette
+6846359412|英語の社内用語をふつうの言葉に|Turn office jargon into plain English
+6849017586|型から作る漫才の台本|Write a manzai comedy script from proven patterns
 # exam|資格・検定|Exam prep|#0b4f6c|国家資格から技能検定まで。通勤や休憩の3分で解ける一問一答。|Question drills for Japanese licences and trade certifications, in Japanese.
 ## 海・空・無線|Sea, air and radio
 6837648058|海事代理士試験を一問一答で|Maritime procedure agent exam
@@ -76,40 +110,6 @@
 6843246942|論理的に考える「型」を身につける|Learn the patterns of logical thinking
 6839197854|どこで計算が合わなくなったかが分かる|A finance calculator that shows where your answer went wrong
 6848101989|恋愛初心者の男性が会話を練習する|First-date conversation practice, in Japanese
-# work|仕事の道具|Work tools|#1a1a1a|現場を歩く人、店に立つ人、書類を作る人のための専用ツール。|Single-purpose tools for people on site, on the road and behind the counter.
-## 配る・点検する・数える|Routes, inspections and counts
-6820955409|どの道を配り終えたか、地図でひと目|See which streets your flyers have covered
-6835071974|立て看板の設置場所を記録して、全部回収|Track every yard sign and get them all back
-6846050258|ネズミ用ベイトステーションの点検地図|Map and log rodent bait stations
-6846590036|水道バルブの定期操作の記録|A valve exercising log for small water systems
-6844601319|交差点の交通量を数えるカウンター|Count traffic at an intersection
-6846442441|歩いて調べる駐車場の占有率|Parking occupancy studies on foot
-6848701108|除雪と融雪剤散布の作業記録|Log snow and ice work before a claim arrives
-6836324769|留守宅の見回り記録とレポート|Visit logs and reports for home watch
-6837613328|釣りガイドが客に渡す釣行記録|Trip logs for fishing guides and their clients
-## 工事・運転|Construction and driving
-6843240836|黒板入りの工事写真から台帳PDFまで|Site photos with a chalkboard, plus a PDF record
-6848076271|壁に隠れる前の仕事を写真で残す|Keep your electrical work before the drywall goes up
-6843573565|朝礼の内容と参加者のサインを残す|Run toolbox talks and keep the sign-in record
-6848046473|作業前に「昨日と違うこと」を確認|A pre-start check for what changed today
-6835446038|駐車場の線引きを設計して見積もる|Lay out and bid a parking lot from your truck
-6846336517|屋外作業ができる時間帯が分かる天気|Know when the weather lets you work outside
-6843628879|豪州トラック運転手の労働・休憩時間|Work and rest hours for Australian truck drivers
-6846337862|オランダの個人事業主向け、年間の労働時間の記録|Track the yearly hours test for Dutch freelancers, in Dutch
-6837954619|郵便局員のローテーション休日と給料日|Rotating days off and paydays for letter carriers
-## 店・教室・園|Shops, classrooms and nurseries
-6845561244|お店のショート動画を段取りどおりに撮影|Shoot short videos for your shop, step by step
-6843342321|理不尽な要求への対応を練習|Practise handling abusive customers, in Japanese
-6846396345|美容師の歩合と支払明細を照合|Check a hairdresser's commission statement
-6843588531|保育園のおたより作り|Write nursery school newsletters in Japanese
-6843602254|学習塾の講習案内と申込書づくり|Course flyers and sign-up forms for cram schools
-6847120301|代理の先生に渡す授業の引き継ぎ書|Sub plans for the morning you wake up sick
-## デスクワーク|Desk work
-6816673054|音を出さずに集中できるポモドーロ|A silent Pomodoro timer for shared spaces
-6791830433|シンプルで速いスキャナー|A simple, quick document scanner
-6843663961|上座・下座がすぐ分かる|Where to sit under Japanese business etiquette
-6846359412|英語の社内用語をふつうの言葉に|Turn office jargon into plain English
-6849017586|型から作る漫才の台本|Write a manzai comedy script from proven patterns
 # play|ゲーム|Games|#c8102e|みんなで1台を回すパーティーゲームから、ひとりで挑む腕試しまで。|Pass-one-phone party games, solo challenges and a few scares.
 ## みんなで遊ぶ|Party games
 6815071536|お題を知らない1人を見つけ出す|Find the one player who doesn't know the word

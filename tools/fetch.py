@@ -48,7 +48,7 @@ for i, s in sorted(D.items()):
              dja=first(a['description']), den=first(b['description']), img={f'{i}.jpg': size(a['artworkUrl512'], '192x192')})
     pair[i] = a, b
 for c in common.load(out)[0]:   # 大きく見せるアプリだけスクショも取る
-    for (i, *_), _ in common.pick(c['apps'], out, 3):
+    for (i, *_), _ in common.pick(c['apps'], out, 3, pin=c['pins']):
         sj, se = [next(iter(x['screenshotUrls'] or x['ipadScreenshotUrls']), None) for x in pair[i]]
         if sj: out[i]['img'][f'{i}-s.jpg'] = size(sj, '600x1300')
         if sj and se and sj != se: out[i]['img'][f'{i}-e.jpg'] = size(se, '600x1300')

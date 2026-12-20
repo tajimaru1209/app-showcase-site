@@ -59,7 +59,7 @@ def feat(a, v):
     im = lambda f, l='': f'<img {l} src="img/{i}-{f}.jpg" alt="{h(short(r["ja"] if f=="s" else r["en"]))}" width="600" height="1300" loading="lazy">'
     shots = im('s', 'lang="ja"') + im('e', 'lang="en"') if f'{i}-e.jpg' in r['img'] else im('s') if f'{i}-s.jpg' in r['img'] else ''
     return f'<li data-v="{" ".join(v)}"><a href="{link(i,r)}"><div class="txt"><img src="img/{i}.jpg" alt="" width="64" height="64" loading="lazy"><b>{name(r)}</b><i>{t(ja,en)}</i></div><div class="phone">{shots}</div></a></li>'
-nav = secs = ''
+nav = secs = first = ''
 for c in cats:
     v, n = count(c['apps'])
     nav += f'<a href="#{c["id"]}" data-v="{v}">{t(c["ja"],c["en"])} <small>{n}</small></a>'
@@ -68,7 +68,9 @@ for c in cats:
         sv, sn = count(ap, '{}本', '{} apps')
         pv = ''.join(f'<img data-v="{" ".join(x)}" src="img/{a[0]}.jpg" alt="" width="40" height="40" loading="lazy">' for a, x in common.pick(ap, A, 6))
         subs += f'<details data-v="{sv}"><summary><h3>{t(sj,se)}</h3><em>{pv}</em><small>{sn}</small></summary><ul class="rows">{"".join(map(row,ap))}</ul></details>'
-    secs += f'''<section id="{c["id"]}" data-v="{v}" style="--c:{c["color"]}"><div class="stage"><header><h2>{t(c["ja"],c["en"])}</h2><p>{t(c["dja"],c["den"])}</p></header><ul class="feat">{"".join(feat(a,x) for a, x in common.pick(c["apps"], A, 3))}</ul></div><div class="subs">{subs}</div></section>\n'''
+    sec = f'''<section id="{c["id"]}" data-v="{v}" style="--c:{c["color"]}"><div class="stage"><header><h2>{t(c["ja"],c["en"])}</h2><p>{t(c["dja"],c["den"])}</p></header><ul class="feat">{"".join(feat(a,x) for a, x in common.pick(c["apps"], A, 3, pin=c["pins"]))}</ul></div><div class="subs">{subs}</div></section>\n'''
+    if first: secs += sec
+    else: first = sec   # 先頭のカテゴリは冒頭のすぐ下に置く
 every = [a for c in cats for a in c['apps']]
 hot = ''.join(row(a, v) for a, v in common.pick(every, A, 6))
 new = {}
@@ -82,5 +84,5 @@ wall = ''.join(f'<img src="img/{i}.jpg" alt="" width="96" height="96">' for i in
 links = ''.join(f'<a href="{h(l.split()[1])}">{h(l.split()[0].replace("_", " "))}</a>' for l in (H/'links.txt').read_text().splitlines() if l.strip() and l[0] != '#')
 ld = json.dumps({"@context":"https://schema.org","@type":"ItemList","name":"iPhone apps by Hiroaki Tajima","numberOfItems":N,"itemListElement":[{"@type":"ListItem","position":k+1,"name":A[i]['ja'],"url":link(i,A[i])} for k,i in enumerate(ids)]}, ensure_ascii=False).replace('<','\\u003c')
 o = (H/'template.html').read_text()
-for k, v in dict(NAV=nav, SECS=secs, WALL=wall, LD=ld, NEW=new, LINKS=links, HOT=hot, N=str(N)).items(): o = o.replace('{{'+k+'}}', v)
+for k, v in dict(NAV=nav, SECS=secs, FIRST=first, WALL=wall, LD=ld, NEW=new, LINKS=links, HOT=hot, N=str(N)).items(): o = o.replace('{{'+k+'}}', v)
 (H.parent/'index.html').write_text(o); print(N, 'apps,', len(cats), 'categories,', len(o)//1024, 'KB')

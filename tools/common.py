@@ -20,20 +20,22 @@ def load(A):
         c = next(c for c in cats if c['id'] == k)
         if c['subs'][-1][0][1] != 'Recently added': c['subs'].append((['新しく追加', 'Recently added'], []))
         c['subs'][-1][1].append((i, r['dja'], r['den']))
-    for c in cats: c['subs'] = [s for s in c['subs'] if s[1]]; c['apps'] = [a for s in c['subs'] for a in s[1]]
+    for c in cats: c['subs'] = [s for s in c['subs'] if s[1]]; c['apps'] = [a for s in c['subs'] for a in s[1]]; c['pins'] = pins(c['id'])
     return [c for c in cats if c['subs']], todo
 def views(r): return ['all'] + r['m']
 def ranked(): return re.findall(r'^(\d{9,})', (H/'picks.txt').read_text(), re.M)
-def top(apps, A, v, n, fill=True):
+def pins(c):
+    m = re.search(rf'^@{c} (.+)$', (H/'picks.txt').read_text(), re.M); return m[1].split() if m else []
+def top(apps, A, v, n, fill=True, pin=()):
     """表示対象 v の中で、売れ筋順に n 本"""
     by = {a[0]: a for a in apps if v in views(A[a[0]])}
-    ids = [i for i in ranked() if i in by]
+    ids = [i for i in dict.fromkeys([*pin, *ranked()]) if i in by]
     if fill: ids += [i for i in by if i not in ids]
     return [by[i] for i in ids[:n]]
-def pick(apps, A, n, fill=True):
+def pick(apps, A, n, fill=True, pin=()):
     """3つの表示対象それぞれの上位をまとめ、(アプリ, 出す対象) を返す"""
     d = {}
     for v in VIEWS:
-        for a in top(apps, A, v, n, fill): d.setdefault(a[0], (a, []))[1].append(v)
-    order = [a[0] for a in top(apps, A, 'all', 999)]
+        for a in top(apps, A, v, n, fill, pin): d.setdefault(a[0], (a, []))[1].append(v)
+    order = [a[0] for a in top(apps, A, 'all', 999, True, pin)]
     return [d[i] for i in order if i in d]
