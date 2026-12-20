@@ -1,0 +1,3 @@
+# ページに出すリンク（表示名 URL）
+YouTube https://www.youtube.com/channel/UCO-i-eizSE_jzW7j9y248pw
+App_Store https://apps.apple.com/developer/id6788194651
