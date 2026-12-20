@@ -22,14 +22,14 @@ img{display:block;max-width:100%}ul{list-style:none;margin:0;padding:0}a{color:i
 :focus-visible{outline:3px solid #1463ff;outline-offset:3px}
 h1,h2,h3,.txt b{word-break:auto-phrase;text-wrap:balance}
 .top{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px var(--g);font-weight:700}
-.top div{display:flex;background:#fff;border-radius:99px;box-shadow:0 0 0 1px #ddd}
+.top{pointer-events:none}.top div{pointer-events:auto;display:flex;background:#fff;border-radius:99px;box-shadow:0 0 0 1px #ddd}
 button{font:inherit;font-size:14px;font-weight:600;border:0;background:none;color:var(--mute);min-height:44px;padding:0 16px;border-radius:99px;cursor:pointer}
 button[aria-pressed=true]{background:var(--ink);color:#fff}
 .hero{position:relative;overflow:hidden;min-height:clamp(240px,34svh,330px);display:grid;grid-template-columns:minmax(0,11fr) minmax(0,10fr);align-items:center;padding-left:var(--g)}
 .hero>div:first-child{padding:66px 0 20px}.hero h1{font-size:clamp(30px,3.5vw,50px);line-height:1.2;font-weight:900;letter-spacing:-.02em}
 .hero h1 span span{display:block}
 .hero p{margin-top:8px;font-size:16px;color:var(--mute)}
-.sns{display:flex;flex-wrap:wrap;gap:0 20px;position:absolute;top:18px;left:calc(var(--g) + 136px);font-size:15px}.sns a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.sns a{text-decoration:underline;text-underline-offset:5px}
+.sns{z-index:3;display:flex;flex-wrap:wrap;gap:0 20px;position:absolute;top:18px;left:calc(var(--g) + 136px);font-size:15px}.sns a,footer a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}.sns a{text-decoration:underline;text-underline-offset:5px}
 .wall{display:grid;grid-template-columns:repeat(7,96px);gap:20px;transform:rotate(-12deg) translate(0,0);justify-content:start;align-self:center;margin-block:-400px}
 .wall img{border-radius:22px;box-shadow:0 8px 20px #0002}
 .wall img:nth-child(7n+2),.wall img:nth-child(7n+4),.wall img:nth-child(7n+6){translate:0 58px}
